@@ -16,7 +16,7 @@ const Contact = () => {
             I'm actively looking for opportunities. If you'd like to chat, feel free to reach out!
           </p>
           <a
-            href="mailto:hello@example.com"
+            href="shalinipandey2191@gmail.com"
             className="inline-flex items-center gap-2 px-8 py-4 bg-primary text-primary-foreground rounded-full font-display font-semibold text-lg shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300"
           >
             <Mail size={20} />

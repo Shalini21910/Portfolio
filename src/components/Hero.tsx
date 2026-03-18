@@ -21,7 +21,7 @@ const Hero = () => {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight mb-4"
         >
-          Hey, I'm <span className="text-primary">Your Name</span>
+          Hey, I'm <span className="text-primary">Shalini Pandey</span>
         </motion.h1>
 
         <motion.p

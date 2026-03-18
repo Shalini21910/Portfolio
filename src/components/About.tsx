@@ -13,16 +13,14 @@ const About = () => {
           <h2 className="text-3xl sm:text-4xl font-bold mb-6">About Me</h2>
           <div className="bg-card rounded-lg p-8 shadow-card">
             <p className="text-body font-body leading-relaxed mb-4">
-              I'm a recent Computer Science graduate passionate about front-end development and creating
-              intuitive user experiences. I love turning complex problems into simple, elegant solutions.
+              I'm a Software Developer and AI/ML enthusiast. I love turning complex problems into simple, elegant solutions.
             </p>
             <p className="text-body font-body leading-relaxed mb-4">
-              During my studies, I built several projects to sharpen my skills in React, TypeScript, and
-              modern web technologies. I'm a fast learner who thrives in collaborative environments.
+              I have built projects to sharpen my skills. I'm a fast learner who thrives in collaborative environments.
             </p>
             <p className="text-body font-body leading-relaxed">
               When I'm not coding, you'll find me exploring open-source projects, reading tech blogs,
-              or sipping coffee while sketching UI ideas. ☕
+              or sipping coffee while sketching ideas. ☕
             </p>
           </div>
         </motion.div>

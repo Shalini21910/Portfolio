@@ -11,18 +11,18 @@ export interface Project {
 export const projects: Project[] = [
   {
     id: 1,
-    title: "Task Tracker App",
-    description: "A full-stack task management app with drag-and-drop, filters, and real-time updates. Built to learn React state management.",
-    tags: ["React", "TypeScript", "Tailwind CSS"],
+    title: " AcroSphere (Alumni Website – A Digital Sphere Of Lifelong Bond)",
+    description: "A web-based platform to connect alumni, students and college. Features include alumni profiles, job/event updates, networking & communication.",
+    tags: ["MERN"],
     github: "#",
     live: "#",
     image: "📋",
   },
   {
     id: 2,
-    title: "Weather Dashboard",
-    description: "A responsive weather app fetching live data from OpenWeather API with beautiful animated icons and 5-day forecasts.",
-    tags: ["React", "REST API", "CSS"],
+    title: "Movie Recommendation",
+    description: "A website to suggest and get movie suggetions.",
+    tags: ["HTML","Python", "FastAPI", "MySQL"],
     github: "#",
     image: "🌤️",
   },
@@ -35,24 +35,16 @@ export const projects: Project[] = [
     live: "#",
     image: "🌐",
   },
-  {
-    id: 4,
-    title: "Chat Application",
-    description: "A real-time messaging app with rooms and typing indicators. Great project for learning WebSockets.",
-    tags: ["Node.js", "Socket.io", "React"],
-    github: "#",
-    image: "💬",
-  },
 ];
 
 export const skills = [
-  "HTML", "CSS", "JavaScript", "TypeScript", "React", "Tailwind CSS",
-  "Node.js", "Git", "GitHub", "REST APIs", "Python", "SQL",
-  "Figma", "VS Code", "Problem Solving", "DSA",
+  "Java","Python","HTML", "CSS", "JavaScript", "TypeScript", "React", "Tailwind CSS",
+  "Node.js", "Git", "GitHub", "Python", "SQL",
+   "VS Code", "Problem Solving", "DSA",
 ];
 
 export const socialLinks = {
-  github: "https://github.com",
-  linkedin: "https://linkedin.com",
-  email: "mailto:hello@example.com",
+  github: "https://github.com/Shalini21910",
+  linkedin: "https://linkedin.com/in/shalini-pandey-691238324",
+  email: "shalinipandey2191@gmail.com",
 };
